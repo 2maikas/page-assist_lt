@@ -1,0 +1,238 @@
+{
+    "pageAssist": "Page Assist",
+    "selectAModel": "Pasirinkite modelį",
+    "save": "Išsaugoti",
+    "saved": "Išsaugota",
+    "cancel": "Atšaukti",
+    "retry": "Bandyti dar kartą",
+    "loadMore": "Įkelti daugiau...",
+    "share": {
+        "tooltip": {
+            "share": "Bendrinti"
+        },
+        "modal": {
+            "title": "Bendrinti pokalbio nuorodą"
+        },
+        "form": {
+            "defaultValue": {
+                "name": "Anonimas",
+                "title": "Pokalbis be pavadinimo"
+            },
+            "title": {
+                "label": "Pokalbio pavadinimas",
+                "placeholder": "Įveskite pokalbio pavadinimą",
+                "required": "Būtinas pokalbio pavadinimas"
+            },
+            "name": {
+                "label": "Jūsų vardas",
+                "placeholder": "Įveskite savo vardą",
+                "required": "Būtinas jūsų vardas"
+            },
+            "btn": {
+                "save": "Generuoti nuorodą",
+                "saving": "Generuojama nuoroda..."
+            }
+        },
+        "notification": {
+            "successGenerate": "Nuoroda nukopijuota į iškarpinę",
+            "failGenerate": "Nepavyko sugeneruoti nuorodos"
+        }
+    },
+    "copyToClipboard": "Kopijuoti į iškarpinę",
+    "webSearch": "Ieškoma internete",
+    "regenerate": "Generuoti iš naujo",
+    "edit": "Redaguoti",
+    "delete": "Ištrinti",
+    "continue": "Tęsti atsakymą",
+    "saveAndSubmit": "Išsaugoti ir pateikti",
+    "editMessage": {
+        "placeholder": "Įrašykite žinutę..."
+    },
+    "submit": "Pateikti",
+    "noData": "Nėra duomenų",
+    "noHistory": "Nėra pokalbių istorijos",
+    "chatWithCurrentPage": "Pokalbis su dabartiniu puslapiu",
+    "beta": "Beta",
+    "tts": "Skaityti balsu",
+    "currentChatModelSettings": "Dabartinio pokalbio modelio nustatymai",
+    "modelSettings": {
+        "label": "Modelio nustatymai",
+        "description": "Nustatykite modelio parinktis visiems pokalbiams",
+        "form": {
+            "keepAlive": {
+                "label": "Išlaikyti gyvą",
+                "help": "nustato, kiek laiko modelis liks įkeltas atmintyje po užklausos (numatytoji: 5 min.)",
+                "placeholder": "pvz. 5m, 10m, 1h"
+            },
+            "temperature": {
+                "label": "Temperatūra",
+                "placeholder": "pvz. 0.7, 1.0"
+            },
+            "numCtx": {
+                "label": "Konteksto lango dydis (num_ctx)",
+                "placeholder": "Įveskite konteksto lango dydį (numatytasis: 2048)"
+            },
+            "numPredict": {
+                "label": "Maks. žetonų (num_predict)",
+                "placeholder": "pvz. 2048, 4096"
+            },
+            "thinking": {
+                "label": "Mąstymo režimas (Ollama)",
+                "levels": {
+                    "off": "Išjungta",
+                    "on": "Įjungta",
+                    "low": "Mažos pastangos samprotauti",
+                    "medium": "Vidutinės pastangos samprotauti",
+                    "high": "Didelės pastangos samprotauti"
+                }
+            },
+            "seed": {
+                "label": "Sėkla",
+                "placeholder": "pvz. 1234",
+                "help": "Modelio išvesties atkuriamumas"
+            },
+            "topK": {
+                "label": "Top K",
+                "placeholder": "pvz. 40, 100"
+            },
+            "topP": {
+                "label": "Top P",
+                "placeholder": "pvz. 0.9, 0.95"
+            },
+            "useMMap": {
+                "label": "useMmap"
+            },
+            "tfsZ": {
+                "label": "TFS-Z",
+                "placeholder": "pvz. 1.0, 1.1"
+            },
+            "numKeep": {
+                "label": "Num Keep",
+                "placeholder": "pvz. 256, 512"
+            },
+            "numThread": {
+                "label": "Num Thread",
+                "placeholder": "pvz. 8, 16"
+            },
+            "useMlock": {
+                "label": "useMlock"
+            },
+            "reasoningEffort": {
+                "label": "Samprotavimo pastangos",
+                "placeholder": "low, medium, high"
+            },
+            "minP": {
+                "label": "Min P",
+                "placeholder": "pvz. 0.05"
+            },
+            "repeatPenalty": {
+                "label": "Pakartojimo bauda",
+                "placeholder": "pvz. 1.1, 1.2"
+            },
+            "repeatLastN": {
+                "label": "Repeat Last N",
+                "placeholder": "pvz. 64, 128"
+            },
+            "numGpu": {
+                "label": "Num GPU",
+                "placeholder": "Įveskite sluoksnių, siunčiamų į GPU, skaičių"
+            },
+            "systemPrompt": {
+                "label": "Laikina sistemos užklausa",
+                "placeholder": "Įveskite sistemos užklausą",
+                "help": "Tai greitas būdas nustatyti sistemos užklausą dabartiniame pokalbyje; ji pakeis pasirinktą sistemos užklausą, jei tokia yra."
+            }
+        },
+        "advanced": "Daugiau modelio nustatymų"
+    },
+    "copilot": {
+        "summary": "Apibendrinti",
+        "explain": "Paaiškinti",
+        "rephrase": "Perfrazuoti",
+        "translate": "Išversti",
+        "custom": "Pasirinktinis"
+    },
+    "citations": "Citavimai",
+    "segmented": {
+        "ollama": "Ollama modeliai",
+        "custom": "Pasirinktiniai modeliai"
+    },
+    "downloadCode": "Atsisiųsti kodą",
+    "date": {
+        "pinned": "Prisegta",
+        "today": "Šiandien",
+        "yesterday": "Vakar",
+        "last7Days": "Paskutinės 7 dienos",
+        "older": "Senesni"
+    },
+    "range": {
+        "deleteConfirm": {
+            "pinned": "Ar tikrai norite ištrinti visas prisegtas žinutes?",
+            "today": "Ar tikrai norite ištrinti visas šiandienos žinutes?",
+            "yesterday": "Ar tikrai norite ištrinti visas vakar dienos žinutes?",
+            "last7Days": "Ar tikrai norite ištrinti visas paskutinių 7 dienų žinutes?",
+            "older": "Ar tikrai norite ištrinti visas senesnes žinutes?"
+        },
+        "tooltip": {
+            "pinned": "Ištrinti visas prisegtas žinutes",
+            "today": "Ištrinti visas šiandienos žinutes",
+            "yesterday": "Ištrinti visas vakar dienos žinutes",
+            "last7Days": "Ištrinti visas paskutinių 7 dienų žinutes",
+            "older": "Ištrinti visas senesnes žinutes"
+        }
+    },
+    "historiesDeleted": "Ištrinta pokalbių: {{count}}",
+    "deleteHistoriesError": "Klaida trinant istorijas",
+    "pin": "Prisegti",
+    "unpin": "Atsegti",
+    "generationInfo": "Generavimo informacija",
+    "sidebarChat": "Šoninio skydelio pokalbis",
+    "reasoning": {
+        "thinking": "Mąstoma....",
+        "thought": "Mąstymo trukmė: {{time}}",
+        "title": "Samprotavimo procesas",
+        "expand": "Rodyti samprotavimą",
+        "collapse": "Slėpti samprotavimą"
+    },
+    "mermaid": "Mermaid",
+    "search": "Ieškoti",
+    "searchResults": "Paieškos rezultatai",
+    "embeddingGen": "Kuriami įterpimai, tai gali užtrukti",
+    "semanticSearch": "Atliekama semantinė paieška",
+    "newBranch": "Nauja šaka",
+    "downloading": "Atsisiunčiama",
+    "mcp": {
+        "tool": "įrankis",
+        "server": "serveris",
+        "toolRequestTitle": "Prašomi įrankiai",
+        "toolResultTitle": "Įrankio rezultatas",
+        "arguments": "Argumentai",
+        "output": "Išvestis",
+        "approvalRequired": "Reikalingas patvirtinimas",
+        "approvalPrompt": "Patvirtinkite šį MCP įrankio iškvietimą prieš jį vykdant.",
+        "approve": "Patvirtinti",
+        "reject": "Atmesti",
+        "rejectWithReason": "Atmesti su pastaba",
+        "rejectionReasonPlaceholder": "Neprivaloma atmetimo priežastis",
+        "noOutput": "Negrąžinta jokia išvestis.",
+        "status": {
+            "success": "Sėkmė",
+            "error": "Klaida"
+        },
+        "action": {
+            "connecting": "Jungiamasi prie MCP serverių",
+            "loading_tools": "Įkeliami MCP įrankiai",
+            "awaiting_approval": "Laukiama patvirtinimo, kad {{tool}} būtų paleistas serveryje {{server}}",
+            "calling_tool": "Kviečiamas {{tool}} serveryje {{server}}",
+            "waiting_result": "Laukiama {{tool}} serveryje {{server}}"
+        }
+    },
+    "cancelPullingModel": {
+        "confirm": "Ar tikrai norite atšaukti atsisiuntimą? Tai sustabdys atsisiuntimo procesą. Remiantis Ollama dokumentacija, vėliau galėsite tęsti nuo tos pačios vietos."
+    },
+    "saveChat": "Išsaugoti pokalbį",
+    "quoteReply": {
+        "reply": "Atsakyti",
+        "remove": "Pašalinti citatą"
+    }
+}

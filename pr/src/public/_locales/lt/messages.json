@@ -1,0 +1,29 @@
+{
+   "contextCustom": {
+      "message": "Pasirinktinis"
+   },
+   "contextExplain": {
+      "message": "Paaiškinti"
+   },
+   "contextRephrase": {
+      "message": "Perfrazuoti"
+   },
+   "contextSummarize": {
+      "message": "Apibendrinti"
+   },
+   "contextTranslate": {
+      "message": "Išversti"
+   },
+   "extDescription": {
+      "message": "Naudokite lokaliai veikiančius DI modelius kaip pagalbininkus naršant internete."
+   },
+   "extName": {
+      "message": "Page Assist – žiniatinklio sąsaja lokaliems DI modeliams"
+   },
+   "openOptionToChat": {
+      "message": "Atidaryti žiniatinklio sąsają pokalbiui"
+   },
+   "openSidePanelToChat": {
+      "message": "Atidaryti šoninį skydelį pokalbiui"
+   }
+}

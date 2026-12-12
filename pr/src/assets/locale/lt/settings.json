@@ -1,0 +1,671 @@
+{
+  "generalSettings": {
+    "title": "Bendrieji nustatymai",
+    "settings": {
+      "heading": "Web UI nustatymai",
+      "speechRecognitionLang": {
+        "label": "Kalbos atpažinimo kalba",
+        "placeholder": "Pasirinkite kalbą"
+      },
+      "language": {
+        "label": "Kalba",
+        "placeholder": "Pasirinkite kalbą"
+      },
+      "forceRTL": {
+        "label": "Visada naudoti RTL išdėstymą"
+      },
+      "darkMode": {
+        "label": "Keisti temą",
+        "options": {
+          "light": "Šviesi",
+          "dark": "Tamsi"
+        }
+      },
+      "defaultCopilotPrompt": {
+        "label": "Numatytoji šoninio skydelio (Copilot) užklausa",
+        "placeholder": "Pasirinkite užklausą"
+      },
+      "defaultWebUIPrompt": {
+        "label": "Numatytoji Web UI užklausa",
+        "placeholder": "Pasirinkite užklausą"
+      },
+      "copilotResumeLastChat": {
+        "label": "Atidarant šoninį skydelį (Copilot), tęsti paskutinį pokalbį"
+      },
+      "turnOnChatWithWebsite": {
+        "label": "Pagal nutylėjimą įjungti pokalbį su svetaine (Copilot)"
+      },
+      "webUIResumeLastChat": {
+        "label": "Atidarant Web UI, tęsti paskutinį pokalbį"
+      },
+      "hideCurrentChatModelSettings": {
+        "label": "Slėpti dabartinio pokalbio modelio nustatymus"
+      },
+      "restoreLastChatModel": {
+        "label": "Atkurti paskutinį naudotą modelį ankstesniuose pokalbiuose"
+      },
+      "sendNotificationAfterIndexing": {
+        "label": "Baigus apdoroti žinių bazę, siųsti pranešimą"
+      },
+      "generateTitle": {
+        "label": "Generuoti pavadinimą naudojant AI"
+      },
+      "ollamaStatus": {
+        "label": "Įjungti arba išjungti Ollama ryšio būsenos tikrinimą"
+      },
+      "wideMode": {
+        "label": "Įjungti plataus ekrano režimą"
+      },
+      "openReasoning": {
+        "label": "Pagal nutylėjimą atidaryti samprotavimo suvestinę"
+      },
+      "defaultThinkingMode": {
+        "label": "Formose rodyti mąstymo režimo būseną"
+      },
+      "userChatBubble": {
+        "label": "Naudoti pokalbio burbulus naudotojo žinutėms"
+      },
+      "hideChatScrollbar": {
+        "label": "Slėpti pokalbio slinkties juostą"
+      },
+      "enableQuoteReply": {
+        "label": "Atsakyti į pažymėtą tekstą asistento žinutėse"
+      },
+      "autoCopyResponseToClipboard": {
+        "label": "Automatiškai kopijuoti atsakymą į iškarpinę"
+      },
+      "useMarkdownForUserMessage": {
+        "label": "Įjungti Markdown formatavimą naudotojo žinutėms"
+      },
+      "copyAsFormattedText": {
+        "label": "Kopijuoti kaip suformatuotą tekstą"
+      },
+      "tabMentionsEnabled": {
+        "label": "Įjungti skirtukų paminėjimą (@tab)"
+      },
+      "pasteLargeTextAsFile": {
+        "label": "Įklijuoti didelį tekstą kaip failą"
+      },
+      "ocrLanguage": {
+        "label": "Numatytoji OCR kalba",
+        "placeholder": "Pasirinkite OCR kalbą"
+      },
+      "sidepanelTemporaryChat": {
+        "label": "Šoniniame skydelyje pagal nutylėjimą įjungti laikiną pokalbį"
+      },
+      "webuiTemporaryChat": {
+        "label": "Web UI pagal nutylėjimą įjungti laikiną pokalbį"
+      },
+      "removeReasoningTagFromCopy": {
+        "label": "Pašalinti samprotavimo žymą iš nukopijuoto teksto"
+      },
+      "youtubeAutoSummarize": {
+        "label": "Rodyti mygtuką „Apibendrinti“ YouTube vaizdo įrašuose."
+      },
+      "hideReasoningWidget": {
+        "label": "Slėpti samprotavimo valdiklį AI žinutėse"
+      },
+      "persistChatInput": {
+        "label": "Išsaugoti pokalbio įvestį (neišsiųstas žinutes)"
+      },
+      "enableMessageQueue": {
+        "label": "Įjungti žinučių eilę srautinio perdavimo metu"
+      },
+      "optimizeQueueForSmallScreen": {
+        "label": "Optimizuoti pokalbio sąsają mažiems ekranams"
+      },
+      "tableTextWrap": {
+        "label": "Įjungti teksto lūžimą Markdown lentelėse"
+      },
+      "showMoreForLargeMessage": {
+        "label": "Rodyti „Rodyti daugiau“ didelėms naudotojo žinutėms"
+      },
+      "showMessageTimestamp": {
+        "label": "Rodyti žinutės laiką"
+      },
+      "sidebarPosition": {
+        "label": "Šoninės juostos padėtis",
+        "options": {
+          "left": "Kairėje",
+          "right": "Dešinėje"
+        }
+      },
+      "showMcpServersInChat": {
+        "label": "Pokalbyje rodyti MCP serverių jungiklį"
+      },
+      "enableAgentWebSearch": {
+        "label": "Naudoti agento interneto paiešką (modelis sprendžia, kada ieškoti ir gauti)"
+      },
+      "mcpHumanInLoop": {
+        "label": "Reikalauti patvirtinimo prieš vykdant MCP įrankius"
+      },
+      "webFetchPrivateApproval": {
+        "label": "Klausti prieš atidarant privačius tinklo adresus"
+      },
+      "showProviderNameInModelList": {
+        "label": "Modelių sąraše rodyti tiekėjo pavadinimą"
+      }
+    },
+    "sidepanelRag": {
+      "heading": "Gavimo nustatymai",
+      "ragEnabled": {
+        "label": "Įjungti įterpimą ir gavimą"
+      },
+      "maxWebsiteContext": {
+        "label": "Maksimalus turinio dydis viso konteksto režimui",
+        "placeholder": "Turinio dydis (numatytasis 4028)"
+      }
+    },
+    "webSearch": {
+      "heading": "Tvarkyti interneto paiešką",
+      "searchMode": {
+        "label": "Atlikti paprastą interneto paiešką"
+      },
+      "provider": {
+        "label": "Paieškos sistema",
+        "placeholder": "Pasirinkite paieškos sistemą"
+      },
+      "totalSearchResults": {
+        "label": "Bendras paieškos rezultatų skaičius",
+        "placeholder": "Įveskite bendrą paieškos rezultatų skaičių"
+      },
+      "visitSpecificWebsite": {
+        "label": "Aplankyti žinutėje nurodytą svetainę"
+      },
+      "searxng": {
+        "url": {
+          "label": "SearXNG URL"
+        },
+        "apiKey": {
+          "label": "SearXNG API raktas (neprivalomas)",
+          "placeholder": "Įveskite savo SearXNG API raktą"
+        }
+      },
+      "braveApi": {
+        "label": "Brave API raktas",
+        "placeholder": "Įveskite savo Brave API raktą"
+      },
+      "tavilyApi": {
+        "label": "Tavily API raktas",
+        "placeholder": "Įveskite savo Tavily API raktą"
+      },
+      "exa": {
+        "label": "Exa API raktas",
+        "placeholder": "Įveskite savo Exa API raktą"
+      },
+      "googleDomain": {
+        "label": "Google domenas"
+      },
+      "searchOnByDefault": {
+        "label": "Pagal nutylėjimą įjungta interneto paieška"
+      },
+      "firecrawlAPIKey": {
+        "label": "Firecrawl API raktas",
+        "placeholder": "Įveskite savo Firecrawl API raktą"
+      },
+      "domainFilter": {
+        "label": "Domenų filtro sąrašas",
+        "description": "Rodyti rezultatus tik iš šių domenų",
+        "placeholder": "pvz. example.com"
+      },
+      "blockedDomains": {
+        "label": "Blokuojami domenai",
+        "description": "Neįtraukti rezultatų iš šių domenų",
+        "placeholder": "pvz. spam.com"
+      }
+    },
+    "system": {
+      "heading": "Sistemos nustatymai",
+      "deleteChatHistory": {
+        "label": "Sistemos atstatymas",
+        "button": "Atstatyti viską",
+        "confirm": "Ar tikrai norite atlikti sistemos atstatymą? Bus išvalyti visi duomenys; šio veiksmo atšaukti negalima."
+      },
+      "export": {
+        "label": "Eksportuoti visus duomenis (pokalbių istoriją, žinių bazę, užklausas ir nustatymus)",
+        "button": "Eksportuoti duomenis",
+        "success": "Eksportas sėkmingas"
+      },
+      "import": {
+        "label": "Importuoti visus duomenis (pokalbių istoriją, žinių bazę, užklausas ir nustatymus)",
+        "button": "Importuoti duomenis",
+        "success": "Importas sėkmingas",
+        "error": "Importo klaida"
+      },
+      "actionIcon": {
+        "label": "Nustatyti numatytąjį veiksmą spustelėjus plėtinio piktogramą"
+      },
+      "contextMenu": {
+        "label": "Nustatyti numatytąjį kontekstinio meniu veiksmą"
+      },
+      "fontSize": {
+        "label": "Šrifto dydis"
+      },
+      "webuiBtnSidePanel": {
+        "label": "Rodyti Web UI mygtuką šoniniame skydelyje"
+      },
+      "chatBackgroundImage": {
+        "label": "Pokalbio fono vaizdas"
+      },
+      "storageSyncEnabled": {
+        "label": "Įjungti naršyklės saugyklos sinchronizavimą (sinchronizuoti nustatymus tarp įrenginių)"
+      }
+    },
+    "tts": {
+      "heading": "Teksto į kalbą nustatymai",
+      "ttsEnabled": {
+        "label": "Įjungti teksto į kalbą"
+      },
+      "ttsAutoPlay": {
+        "label": "Automatiškai atkurti balso atsakymą po užbaigimo"
+      },
+      "ttsProvider": {
+        "label": "Teksto į kalbą tiekėjas",
+        "placeholder": "Pasirinkite tiekėją"
+      },
+      "ttsVoice": {
+        "label": "Teksto į kalbą balsas",
+        "placeholder": "Pasirinkite balsą"
+      },
+      "ssmlEnabled": {
+        "label": "Įjungti SSML (kalbos sintezės žymėjimo kalba)"
+      },
+      "responseSplitting": {
+        "label": "Atsakymo skaidymas"
+      },
+      "removeReasoningTagTTS": {
+        "label": "Pašalinti samprotavimo žymą iš TTS"
+      },
+      "removeEmojisTTS": {
+        "label": "Pašalinti jaustukus iš TTS"
+      }
+    },
+    "stt": {
+      "heading": "Kalbos į tekstą nustatymai",
+      "autoStopTimeout": {
+        "label": "Automatinio sustabdymo laikas (ms)",
+        "placeholder": "Įveskite automatinio sustabdymo laiką milisekundėmis"
+      },
+      "autoSubmitVoiceMessage": {
+        "label": "Automatiškai pateikti balso žinutę"
+      }
+    }
+  },
+  "manageModels": {
+    "title": "Tvarkyti modelius",
+    "addBtn": "Pridėti naują modelį",
+    "columns": {
+      "name": "Pavadinimas",
+      "digest": "Maišos kodas",
+      "nickname": "Slapyvardis",
+      "modifiedAt": "Modifikuota",
+      "size": "Dydis",
+      "actions": "Veiksmai"
+    },
+    "expandedColumns": {
+      "parentModel": "Pagrindinis modelis",
+      "format": "Formatas",
+      "family": "Šeima",
+      "parameterSize": "Parametrų dydis",
+      "quantizationLevel": "Kvantavimo lygis"
+    },
+    "tooltip": {
+      "delete": "Ištrinti modelį",
+      "repull": "Atsisiųsti modelį iš naujo",
+      "editNickname": "Redaguoti slapyvardį"
+    },
+    "confirm": {
+      "delete": "Ar tikrai norite ištrinti šį modelį?",
+      "repull": "Ar tikrai norite iš naujo atsisiųsti šį modelį?"
+    },
+    "modal": {
+      "title": "Pridėti naują modelį",
+      "placeholder": "Įveskite modelio pavadinimą",
+      "pull": "Atsisiųsti modelį"
+    },
+    "notification": {
+      "pullModel": "Atsisiunčiamas modelis",
+      "pullModelDescription": "Atsisiunčiamas {{modelName}} modelis. Daugiau informacijos rasite plėtinio piktogramoje.",
+      "cancellingDownload": "Atšaukiamas atsisiuntimas",
+      "cancellingDownloadDescription": "Modelio atsisiuntimas atšaukiamas...",
+      "success": "Sėkmė",
+      "error": "Klaida",
+      "successDescription": "Modelis sėkmingai atsisiųstas",
+      "successDeleteDescription": "Modelis sėkmingai ištrintas",
+      "someError": "Įvyko klaida. Bandykite vėliau"
+    }
+  },
+  "managePrompts": {
+    "title": "Tvarkyti užklausas",
+    "addBtn": "Pridėti naują užklausą",
+    "option1": "Įprasta",
+    "option2": "RAG",
+    "questionPrompt": "Klausimo užklausa",
+    "segmented": {
+      "custom": "Pasirinktinės užklausos",
+      "copilot": "Copilot užklausos"
+    },
+    "columns": {
+      "title": "Pavadinimas",
+      "prompt": "Užklausa",
+      "type": "Užklausos tipas",
+      "actions": "Veiksmai"
+    },
+    "systemPrompt": "Sistemos užklausa",
+    "quickPrompt": "Greitoji užklausa",
+    "tooltip": {
+      "delete": "Ištrinti užklausą",
+      "edit": "Redaguoti užklausą"
+    },
+    "confirm": {
+      "delete": "Ar tikrai norite ištrinti šią užklausą? Šio veiksmo atšaukti negalima."
+    },
+    "modal": {
+      "addTitle": "Pridėti naują užklausą",
+      "editTitle": "Redaguoti užklausą"
+    },
+    "form": {
+      "title": {
+        "label": "Pavadinimas",
+        "placeholder": "Mano nuostabi užklausa",
+        "required": "Įveskite pavadinimą"
+      },
+      "prompt": {
+        "label": "Užklausa",
+        "placeholder": "Įveskite užklausą",
+        "required": "Įveskite užklausą",
+        "help": "Užklausoje galite naudoti {key} kaip kintamąjį.",
+        "missingTextPlaceholder": "Užklausoje trūksta {text} kintamojo. Pridėkite jį."
+      },
+      "isSystem": {
+        "label": "Sistemos užklausa"
+      },
+      "btnSave": {
+        "saving": "Pridedama užklausa...",
+        "save": "Pridėti užklausą"
+      },
+      "btnEdit": {
+        "saving": "Atnaujinama užklausa...",
+        "save": "Atnaujinti užklausą"
+      }
+    },
+    "notification": {
+      "addSuccess": "Užklausa pridėta",
+      "addSuccessDesc": "Užklausa sėkmingai pridėta",
+      "error": "Klaida",
+      "someError": "Įvyko klaida. Bandykite vėliau",
+      "updatedSuccess": "Užklausa atnaujinta",
+      "updatedSuccessDesc": "Užklausa sėkmingai atnaujinta",
+      "deletedSuccess": "Užklausa ištrinta",
+      "deletedSuccessDesc": "Užklausa sėkmingai ištrinta"
+    }
+  },
+  "manageShare": {
+    "title": "Tvarkyti bendrinimą",
+    "heading": "Konfigūruoti puslapio bendrinimo URL",
+    "form": {
+      "url": {
+        "label": "Puslapio bendrinimo URL",
+        "placeholder": "Įveskite puslapio bendrinimo URL",
+        "required": "Įveskite puslapio bendrinimo URL!",
+        "help": "Privatumo sumetimais galite patys talpinti puslapio bendrinimo paslaugą ir nurodyti jos URL čia. <anchor>Sužinokite daugiau</anchor>."
+      }
+    },
+    "webshare": {
+      "heading": "Interneto bendrinimas",
+      "columns": {
+        "title": "Pavadinimas",
+        "url": "URL",
+        "actions": "Veiksmai"
+      },
+      "tooltip": {
+        "delete": "Ištrinti bendrinimą"
+      },
+      "confirm": {
+        "delete": "Ar tikrai norite ištrinti šį bendrinimą? Šio veiksmo atšaukti negalima."
+      },
+      "label": "Tvarkyti puslapio bendrinimą",
+      "description": "Įjungti arba išjungti puslapio bendrinimo funkciją"
+    },
+    "notification": {
+      "pageShareSuccess": "Puslapio bendrinimo URL sėkmingai atnaujintas",
+      "someError": "Įvyko klaida. Bandykite vėliau",
+      "webShareDeleteSuccess": "Interneto bendrinimas sėkmingai ištrintas"
+    }
+  },
+  "ollamaSettings": {
+    "title": "Ollama nustatymai",
+    "heading": "Konfigūruoti Ollama",
+    "settings": {
+      "ollamaUrl": {
+        "label": "Ollama URL",
+        "placeholder": "Įveskite Ollama URL"
+      },
+      "globalEnable": {
+        "label": "Visuotinai įjungti arba išjungti Ollama integraciją",
+        "warning": "Visuotinai išjungus Ollama integraciją, Page Assist negaus modelių iš Ollama. Vis tiek galite pridėti Ollama egzempliorių skiltyje <anchor>Su OpenAI suderinama API</anchor>, ji veiks tinkamai."
+      },
+      "advanced": {
+        "label": "Išplėstinė Ollama URL konfigūracija",
+        "urlRewriteEnabled": {
+          "label": "Įjungti arba išjungti pasirinktinį kilmės URL"
+        },
+        "rewriteUrl": {
+          "label": "Pasirinktinis kilmės URL",
+          "placeholder": "Įveskite pasirinktinį kilmės URL"
+        },
+        "autoCORSFix": {
+          "label": "Įjungti arba išjungti automatinį Ollama CORS taisymą"
+        },
+        "headers": {
+          "label": "Pasirinktinės antraštės",
+          "add": "Pridėti antraštę",
+          "key": {
+            "label": "Antraštės raktas",
+            "placeholder": "Authorization"
+          },
+          "value": {
+            "label": "Antraštės reikšmė",
+            "placeholder": "Bearer token"
+          }
+        },
+        "help": "Jei naudodami Page Assist susiduriate su Ollama ryšio problemomis, galite sukonfigūruoti pasirinktinį kilmės URL. Daugiau apie konfigūraciją – <anchor>spauskite čia</anchor>."
+      }
+    }
+  },
+  "manageSearch": {
+    "title": "Tvarkyti interneto paiešką",
+    "heading": "Konfigūruoti interneto paiešką"
+  },
+  "mcpSettings": {
+    "title": "MCP serveriai",
+    "heading": "Tvarkyti MCP serverius",
+    "subheading": "Pridėkite HTTP MCP serverius įprastam pokalbiui, įskaitant bearer autentifikaciją ir pasirinktines antraštes.",
+    "addBtn": "Pridėti MCP serverį",
+    "humanInLoop": {
+      "label": "Reikalauti patvirtinimo prieš vykdant MCP įrankius",
+      "description": "Rekomenduojama MCP serveriams su rašymo teisėmis ar kitais šalutiniais poveikiais. Žemiau vis tiek galite leisti arba išjungti atskirus įrankius.",
+      "enabledHint": "Įjungtas žmogaus patvirtinimas. MCP įrankiai prieš vykdymą prašys patvirtinimo.",
+      "disabledHint": "MCP įrankiai pagal nutylėjimą vykdomi be patvirtinimo. Įjunkite tai, kai MCP serveris gali rašyti failus, keisti duomenis, siųsti žinutes ar daryti kitus pakeitimus."
+    },
+    "maxToolRounds": {
+      "label": "Maksimalus įrankių iškvietimų ratų skaičius vienai žinutei",
+      "description": "Neleidžia modeliui be galo kartoti įrankių iškvietimų. Pasiekus ribą, modelio prašoma atsakyti tuo, ką jau turi. Padidinkite, jei atliekate ilgas kelių žingsnių užduotis."
+    },
+    "table": {
+      "name": "Pavadinimas",
+      "url": "URL",
+      "tools": "Talpykloje esantys įrankiai",
+      "status": "Patikra",
+      "notValidated": "Dar nepatikrinta",
+      "toolsUnavailable": "Nėra talpykloje esančių įrankių",
+      "auth": "Autentifikacija",
+      "enabled": "Įjungta",
+      "actions": "Veiksmai",
+      "toolName": "Įrankio pavadinimas",
+      "toolDescription": "Aprašymas"
+    },
+    "actions": {
+      "refreshTools": "Atnaujinti įrankius",
+      "enable": "Įjungti",
+      "disable": "Išjungti"
+    },
+    "status": {
+      "ready": "Prieinama įrankių: {{count}}",
+      "failed": "Patikra nepavyko",
+      "notValidated": "Nepatikrinta",
+      "lastChecked": "Paskutinį kartą tikrinta: {{value}}"
+    },
+    "auth": {
+      "none": "Be autentifikacijos",
+      "bearer": "Bearer raktas"
+    },
+    "modal": {
+      "titleAdd": "Pridėti MCP serverį",
+      "titleEdit": "Redaguoti MCP serverį",
+      "deleteConfirm": "Ištrinti {{name}}?",
+      "name": {
+        "label": "Serverio pavadinimas",
+        "placeholder": "Mano MCP serveris",
+        "required": "Įveskite serverio pavadinimą"
+      },
+      "url": {
+        "label": "Serverio URL",
+        "placeholder": "https://example.com/mcp",
+        "help": "Šiuo metu palaikomi tik Streamable HTTP MCP galiniai taškai per HTTP arba HTTPS.",
+        "required": "Įveskite serverio URL",
+        "invalid": "Įveskite tinkamą HTTP arba HTTPS URL"
+      },
+      "transportNotice": {
+        "title": "Transporto palaikymas",
+        "description": "Page Assist palaiko tik Streamable HTTP MCP serverius. Senesni SSE galiniai taškai, pvz., /sse arba /messages?sessionId=..., nepalaikomi."
+      },
+      "auth": {
+        "label": "Autentifikacija"
+      },
+      "bearerToken": {
+        "label": "Bearer raktas",
+        "placeholder": "Įveskite bearer raktą",
+        "required": "Įveskite bearer raktą"
+      },
+      "enabled": {
+        "label": "Visuotinis įjungimas"
+      },
+      "headers": {
+        "label": "Pasirinktinės antraštės",
+        "add": "Pridėti antraštę",
+        "key": {
+          "label": "Antraštės raktas",
+          "placeholder": "X-Request-ID"
+        },
+        "value": {
+          "label": "Antraštės reikšmė",
+          "placeholder": "value"
+        }
+      },
+      "validation": {
+        "title": "Patikrinti įrankius",
+        "help": "Prisijunkite prie MCP serverio, gaukite prieinamus įrankius ir išsaugokite juos talpykloje prieš išsaugodami. Patikra tikisi Streamable HTTP MCP galinio taško.",
+        "button": "Patikrinti ir įkelti įrankius",
+        "availableTools": "Prieinami įrankiai",
+        "idle": "Patikrinkite šį serverį, kad patvirtintumėte ryšį ir įkeltumėte jo prieinamus įrankius.",
+        "stale": "Ryšio duomenys pasikeitė. Patikrinkite dar kartą, kad atnaujintumėte talpykloje esančius įrankius.",
+        "failed": "Nepavyko patikrinti šio MCP serverio.",
+        "success": "Sėkmingai patikrinta. Prieinama įrankių: {{count}}.",
+        "syncedAt": "Paskutinį kartą sinchronizuota: {{value}}",
+        "saveHint": "Išsaugant bus patikrinta dabartinė konfigūracija, jei talpykloje esantis įrankių sąrašas pasenęs arba jo nėra."
+      },
+      "submit": "Išsaugoti MCP serverį",
+      "update": "Atnaujinti MCP serverį"
+    },
+    "notification": {
+      "added": "MCP serveris pridėtas",
+      "updated": "MCP serveris atnaujintas",
+      "deleted": "MCP serveris ištrintas",
+      "validated": "Įkelta MCP įrankių: {{count}}",
+      "toolsRefreshed": "Atnaujinti {{name}} įrankiai",
+      "validationFailedTitle": "MCP patikra nepavyko",
+      "storageBlockedTitle": "Page Assist negali išsaugoti duomenų",
+      "storageBlockedDescription": "Firefox privatusis režimas nepalaiko duomenų saugojimo IndexedDB. Tvarkykite MCP serverius įprastame lange."
+    }
+  },
+  "about": {
+    "title": "Apie",
+    "heading": "Apie",
+    "chromeVersion": "Page Assist versija",
+    "ollamaVersion": "Ollama versija",
+    "support": "Galite paremti Page Assist projektą aukodami arba remdami per šias platformas:",
+    "koFi": "Paremkite per Ko-fi",
+    "githubSponsor": "Remkite per GitHub",
+    "githubRepo": "GitHub saugykla"
+  },
+  "manageKnowledge": {
+    "title": "Tvarkyti žinias",
+    "heading": "Konfigūruoti žinių bazę"
+  },
+  "rag": {
+    "title": "Apdorojimo grandinės nustatymai",
+    "ragSettings": {
+      "label": "RAG nustatymai",
+      "model": {
+        "label": "Įterpimo modelis",
+        "required": "Pasirinkite modelį",
+        "help": "Labai rekomenduojama naudoti įterpimo modelius, tokius kaip `nomic-embed-text`.",
+        "placeholder": "Pasirinkite modelį"
+      },
+      "chunkSize": {
+        "label": "Fragmento dydis",
+        "placeholder": "Įveskite fragmento dydį",
+        "required": "Įveskite fragmento dydį"
+      },
+      "chunkOverlap": {
+        "label": "Fragmentų persidengimas",
+        "placeholder": "Įveskite fragmentų persidengimą",
+        "required": "Įveskite fragmentų persidengimą"
+      },
+      "totalFilePerKB": {
+        "label": "Numatytasis žinių bazės failo įkėlimo limitas",
+        "placeholder": "Įveskite numatytąjį failo įkėlimo limitą (pvz., 10)",
+        "required": "Įveskite numatytąjį failo įkėlimo limitą"
+      },
+      "noOfRetrievedDocs": {
+        "label": "Gautų dokumentų skaičius",
+        "placeholder": "Įveskite gautų dokumentų skaičių",
+        "required": "Įveskite gautų dokumentų skaičių"
+      },
+      "splittingSeparator": {
+        "label": "Skyriklis",
+        "placeholder": "Įveskite skyriklį (pvz., \\n\\n)",
+        "required": "Įveskite skyriklį"
+      },
+      "splittingStrategy": {
+        "label": "Teksto skaidymo įrankis"
+      }
+    },
+    "prompt": {
+      "label": "Konfigūruoti RAG užklausą",
+      "option1": "Įprasta",
+      "option2": "Interneto paieška",
+      "alert": "Sistemos užklausos konfigūravimas čia nebenaudojamas. Norėdami pridėti ar redaguoti užklausas, naudokite skiltį „Tvarkyti užklausas“. Ši skiltis bus pašalinta būsimame leidime",
+      "systemPrompt": "Sistemos užklausa",
+      "systemPromptPlaceholder": "Įveskite sistemos užklausą",
+      "webSearchPrompt": "Interneto paieškos užklausa",
+      "webSearchPromptHelp": "Neišimkite `{search_results}` iš užklausos.",
+      "webSearchPromptError": "Įveskite interneto paieškos užklausą",
+      "webSearchPromptPlaceholder": "Įveskite interneto paieškos užklausą",
+      "webSearchFollowUpPrompt": "Interneto paieškos papildomo klausimo užklausa",
+      "webSearchFollowUpPromptHelp": "Neišimkite `{chat_history}` ir `{question}` iš užklausos.",
+      "webSearchFollowUpPromptError": "Įveskite interneto paieškos papildomo klausimo užklausą!",
+      "webSearchFollowUpPromptPlaceholder": "Jūsų interneto paieškos papildomo klausimo užklausa"
+    }
+  },
+  "chromeAiSettings": {
+    "title": "Chrome AI nustatymai"
+  },
+  "memory": {
+    "enableMemoryTool": {
+      "label": "Įjungti atminties įrankį"
+    }
+  },
+  "mermaid": "Mermaid"
+}

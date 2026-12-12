@@ -1,0 +1,92 @@
+{
+    "addBtn": "Pridėti naujų žinių",
+    "columns": {
+        "title": "Pavadinimas",
+        "status": "Būsena",
+        "embeddings": "Įterpimo modelis",
+        "createdAt": "Sukurta",
+        "action": "Veiksmai"
+    },
+    "expandedColumns": {
+        "name": "Pavadinimas"
+    },
+    "confirm": {
+        "delete": "Ar tikrai norite ištrinti šias žinias?",
+        "deleteSource": "Ar tikrai norite ištrinti šį šaltinį?"
+    },
+    "deleteSuccess": "Žinios sėkmingai ištrintos",
+    "status": {
+        "pending": "Laukiama",
+        "finished": "Baigta",
+        "processing": "Apdorojama",
+        "failed": "Nepavyko"
+    },
+    "addKnowledge": "Pridėti žinių",
+    "updateKnowledge": "Pridėti šaltinį",
+    "form": {
+        "tabs": {
+            "upload": "Įkelti failą",
+            "text": "Teksto įvestis"
+        },
+        "title": {
+            "label": "Žinių pavadinimas (neprivaloma)",
+            "placeholder": "Įveskite žinių pavadinimą",
+            "placeholderOptional": "Neprivalomas pavadinimas (pagal nutylėjimą – pirmieji 50 simbolių)",
+            "required": "Būtina nurodyti žinių pavadinimą"
+        },
+        "uploadFile": {
+            "label": "Įkelti failą",
+            "uploadText": "Nuvilkite failą čia arba spustelėkite, kad įkeltumėte",
+            "uploadHint": "Palaikomi failų tipai: .pdf, .csv, .txt, .md, .docx",
+            "required": "Failas yra būtinas",
+            "uploadError": "Nepalaikomas failo tipas"
+        },
+        "textInput": {
+            "typeLabel": "Tipas",
+            "type": {
+                "plain": "Paprastas tekstas",
+                "markdown": "Markdown",
+                "code": "Kodas"
+            },
+            "contentLabel": "Turinys",
+            "placeholder": "Įklijuokite arba įrašykite tekstą čia...",
+            "required": "Teksto turinys yra būtinas",
+            "tooLarge": "Turinys per didelis. Laikykite jį iki 500 tūkst. simbolių.",
+            "defaultTitle": "Tekstas be pavadinimo"
+        },
+        "submit": "Pateikti",
+        "success": "Žinios sėkmingai pridėtos"
+    },
+    "noEmbeddingModel": "Pirmiausia pridėkite įterpimo modelį RAG nustatymų puslapyje",
+    "newSource": "Naujas šaltinis",
+    "editSettings": {
+        "title": "Redaguoti žinių nustatymus",
+        "success": "Žinių nustatymai sėkmingai atnaujinti",
+        "variableInfo": {
+            "title": "Galimi kintamieji",
+            "description": "Užklausose galite naudoti šiuos kintamuosius:",
+            "context": "Iš jūsų žinių bazės gautas kontekstas",
+            "query": "Naudotojo klausimas arba užklausa"
+        },
+        "form": {
+            "title": {
+                "label": "Žinių pavadinimas",
+                "placeholder": "Įveskite žinių pavadinimą",
+                "required": "Būtina nurodyti žinių pavadinimą"
+            },
+            "systemPrompt": {
+                "label": "Sistemos užklausa",
+                "help": "Pritaikykite, kaip AI atsako naudodamas jūsų žinių bazę. Naudokite {context} gautai informacijai ir {question} naudotojo klausimui. Pastaba: {question} užklausoje yra būtinas, kitaip modelis negaus klausimo konteksto.",
+                "placeholder": "Įveskite savo sistemos užklausą...",
+                "prefillButton": "Naudoti numatytąją užklausą"
+            },
+            "followupPrompt": {
+                "label": "Papildomo klausimo užklausa",
+                "help": "Pritaikykite, kaip apdorojami papildomi klausimai. Ši užklausa performuluoja papildomus klausimus į savarankiškus klausimus.",
+                "placeholder": "Įveskite savo papildomų klausimų užklausą...",
+                "prefillButton": "Naudoti numatytąją užklausą"
+            }
+        },
+        "tooltip": "Redaguoti žinių nustatymus"
+    }
+}

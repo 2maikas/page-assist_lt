@@ -1,0 +1,27 @@
+{
+    "heading": "Konfigūruoti Chrome AI",
+    "status": {
+        "label": "Įjungti arba išjungti Chrome AI palaikymą „Page Assist“"
+    },
+    "error": {
+        "browser_not_supported": "Šios Chrome versijos „Gemini Nano“ modelis nepalaiko. Atnaujinkite į 138 ar naujesnę versiją.",
+        "ai_not_supported": "Nustatymas chrome://flags/#prompt-api-for-gemini-nano neįjungtas. Įjunkite jį.",
+        "ai_not_ready": "„Gemini Nano“ dar neparengtas; dar kartą patikrinkite Chrome nustatymus.",
+        "internal_error": "Įvyko vidinė klaida. Bandykite vėliau."
+    },
+    "errorDescription": "Kad galėtumėte naudoti Chrome AI, reikia Chrome 138 ar naujesnės versijos. Atlikite šiuos veiksmus:\n\n1. Atidarykite `chrome://flags/#prompt-api-for-gemini-nano` ir įjunkite „Prompt API for Gemini Nano“.\n2. Paleiskite Chrome iš naujo, kad vėliavėlė įsigaliotų.\n3. Grįžkite į šį puslapį ir spauskite „Atsisiųsti modelį“ – pirmą kartą bus atsisiųstas 4 GB modelis.\n4. Kai modelis atsisiųstas, „Gemini Nano“ galima įjungti per „Page Assist“.",
+    "downloadModel": "Atsisiųsti modelį",
+    "modelDownloadWarning": "Bus atsisiųstas modelis, kurio apytikslis dydis nuo 1,5 GB iki 2,4 GB. Įsitikinkite, kad turite pakankamai vietos diske.",
+    "downloadModal": {
+        "title": "Atsisiųsti „Gemini Nano“ modelį",
+        "warning": "Reikalingas didelis atsisiuntimas",
+        "warningDescription": "Bus atsisiųsta apie 4 GB duomenų. Įsitikinkite, kad turite pakankamai vietos diske ir stabilų interneto ryšį.",
+        "confirm": "Atsisiųsti dabar",
+        "cancel": "Atšaukti",
+        "downloading": "Atsisiunčiamas modelis",
+        "downloadingDescription": "Atsisiunčiamas „Gemini Nano“ modelis. Tai gali užtrukti kelias minutes, priklausomai nuo interneto ryšio.",
+        "pleaseWait": "Atsisiuntimo metu neuždarykite šio lango..."
+    },
+    "downloadSuccess": "Modelis sėkmingai atsisiųstas!",
+    "downloadError": "Nepavyko atsisiųsti modelio. Bandykite dar kartą."
+}

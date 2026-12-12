@@ -1,0 +1,128 @@
+{
+    "settings": "Su OpenAI suderinama API",
+    "heading": "Su OpenAI suderinama API",
+    "subheading": "Čia tvarkykite ir konfigūruokite su OpenAI API suderinamus tiekėjus.",
+    "addBtn": "Pridėti tiekėją",
+    "table": {
+        "name": "Tiekėjo pavadinimas",
+        "baseUrl": "Bazinis URL",
+        "actions": "Veiksmas"
+    },
+    "modal": {
+        "titleAdd": "Pridėti naują tiekėją",
+        "titleEdit": "Redaguoti tiekėją",
+        "name": {
+            "label": "Tiekėjo pavadinimas",
+            "required": "Būtina nurodyti tiekėjo pavadinimą.",
+            "placeholder": "Įveskite tiekėjo pavadinimą"
+        },
+        "baseUrl": {
+            "label": "Bazinis URL",
+            "help": "OpenAI API tiekėjo bazinis URL, pvz. (http://localhost:1234/v1)",
+            "required": "Būtinas bazinis URL.",
+            "placeholder": "Įveskite bazinį URL"
+        },
+        "apiKey": {
+            "label": "API raktas",
+            "required": "Būtinas API raktas.",
+            "placeholder": "Įveskite API raktą",
+            "create": "Sukurti API raktą"
+        },
+        "submit": "Išsaugoti",
+        "update": "Atnaujinti",
+        "deleteConfirm": "Ar tikrai norite ištrinti šį tiekėją?",
+        "model": {
+            "title": "Modelių sąrašas",
+            "subheading": "Pasirinkite pokalbio modelius, kuriuos norite naudoti su šiuo tiekėju.",
+            "success": "Nauji modeliai sėkmingai pridėti."
+        },
+        "tipLMStudio": "Page Assist automatiškai gaus LM Studio įkeltus modelius. Jų pridėti rankiniu būdu nereikia.",
+        "vertex": {
+            "projectId": {
+                "label": "Google Cloud projekto ID",
+                "required": "Įveskite Google Cloud projekto ID",
+                "placeholder": "my-gcp-project-123456"
+            },
+            "location": {
+                "label": "Vieta / regionas",
+                "required": "Pasirinkite vietą"
+            },
+            "serviceAccount": {
+                "label": "Paslaugos paskyros JSON",
+                "required": "Įklijuokite paslaugos paskyros JSON arba prieigos raktą",
+                "help": "Įkelkite paslaugos paskyros rakto failą arba įklijuokite jo JSON čia. Jis saugomas vietoje ir naudojamas trumpalaikiams prieigos raktams jūsų naršyklėje generuoti. Taip pat galite įklijuoti tiesioginį prieigos raktą.",
+                "upload": "Įkelti JSON failą",
+                "uploaded": "Paslaugos paskyra įkelta iš failo.",
+                "invalid": "Šis failas nėra tinkamas JSON."
+            }
+        }
+    },
+    "addSuccess": "Tiekėjas sėkmingai pridėtas.",
+    "deleteSuccess": "Tiekėjas sėkmingai ištrintas.",
+    "updateSuccess": "Tiekėjas sėkmingai atnaujintas.",
+    "delete": "Ištrinti",
+    "edit": "Redaguoti",
+    "newModel": "Pridėti modelių prie tiekėjo",
+    "noNewModel": "LMStudio, Ollama ir Llamafile atveju modeliai gaunami dinamiškai. Rankiniu būdu pridėti nereikia.",
+    "searchModel": "Ieškoti modelio",
+    "selectAll": "Pasirinkti visus",
+    "save": "Išsaugoti",
+    "saving": "Išsaugoma...",
+    "manageModels": {
+        "columns": {
+            "name": "Modelio pavadinimas",
+            "model_type": "Modelio tipas",
+            "model_id": "Modelio ID",
+            "provider": "Tiekėjo pavadinimas",
+            "actions": "Veiksmas",
+            "nickname": "Modelio slapyvardis"
+        },
+        "tooltip": {
+            "delete": "Ištrinti"
+        },
+        "confirm": {
+            "delete": "Ar tikrai norite ištrinti šį modelį?"
+        },
+        "modal": {
+            "title": "Pridėti pasirinktinį modelį",
+            "titleEdit": "Redaguoti pasirinktinį modelį",
+            "form": {
+                "name": {
+                    "label": "Modelio ID",
+                    "placeholder": "deepseek-v3.1",
+                    "required": "Būtinas modelio ID."
+                },
+                "provider": {
+                    "label": "Tiekėjas",
+                    "placeholder": "Pasirinkite tiekėją",
+                    "required": "Būtinas tiekėjas."
+                },
+                "type": {
+                    "label": "Modelio tipas"
+                }
+            }
+        }
+    },
+    "noModelFound": "Modelių nerasta. Įsitikinkite, kad pridėjote tinkamą tiekėją su baziniu URL ir API raktu.",
+    "radio": {
+        "chat": "Pokalbio modelis",
+        "embedding": "Įterpimo modelis",
+        "chatInfo": "naudojamas pokalbiams užbaigti ir konversacijai generuoti",
+        "embeddingInfo": "naudojamas RAG ir kitoms semantinės paieškos užduotims."
+    },
+    "nicknameModal": {
+        "title": "Pridėti / redaguoti modelio slapyvardį",
+        "form": {
+            "modelName": {
+                "label": "Modelio pavadinimas",
+                "placeholder": "Įveskite modelio pavadinimą",
+                "required": "Būtinas modelio pavadinimas."
+            },
+            "modelAvatar": {
+                "label": "Modelio avataras",
+                "placeholder": "Įveskite modelio avataro nuorodą",
+                "help": "Įveskite modelio avataro URL. Šis vaizdas bus rodomas pokalbio lange."
+            }
+        }
+    }
+}

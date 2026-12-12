@@ -1,0 +1,51 @@
+{
+    "ollamaState": {
+        "searching": "Ieškoma jūsų Ollama 🦙",
+        "running": "Ollama veikia 🦙",
+        "notRunning": "Nepavyksta prisijungti prie Ollama 🦙",
+        "connectionError": "Atrodo, kad yra ryšio klaida. Trikčių šalinimo instrukcijų ieškokite šioje <anchor>dokumentacijoje</anchor>.",
+        "noOllamaHint": "Neturite įdiegę Ollama? Ollama integraciją galite išjungti <anchor>Ollama nustatymuose</anchor>."
+    },
+    "formError": {
+        "noModel": "Pasirinkite modelį",
+        "noEmbeddingModel": "Nustatykite įterpimo modelį puslapyje Nustatymai > RAG"
+    },
+    "form": {
+        "textarea": {
+            "placeholder": "Įrašykite žinutę..."
+        },
+        "webSearch": {
+            "on": "Įjungta",
+            "off": "Išjungta"
+        },
+        "thinking": {
+            "on": "Įjungta",
+            "off": "Išjungta",
+            "level": "Lygis",
+            "levels": {
+                "low": "Žemas",
+                "medium": "Vidutinis",
+                "high": "Aukštas"
+            }
+        }
+    },
+    "tooltip": {
+        "searchInternet": "Ieškoti internete",
+        "thinking": "Įjunkite samprotavimo režimą, kad matytumėte modelio mąstymo procesą",
+        "speechToText": "Kalba į tekstą",
+        "uploadImage": "Įkelti vaizdą",
+        "stopStreaming": "Sustabdyti",
+        "knowledge": "Žinios",
+        "vision": "[Eksperimentinis] Vaizdų pokalbis",
+        "clearContext": "Išvalyti kontekstą",
+        "uploadDocuments": "Įkelti dokumentus (beta)",
+        "mcpServers": "MCP serveriai",
+        "mcpEmpty": "Nėra sukonfigūruotų MCP serverių",
+        "mcpEmptyDesc": "Prijunkite MCP serverius, kad pokalbyje galėtumėte naudoti įrankius.",
+        "mcpAddServer": "Pridėti MCP serverį"
+    },
+    "sendWhenEnter": "Siųsti paspaudus Enter",
+    "welcome": "Sveiki! Kaip galiu padėti?",
+    "useOCR": "Išgauti tekstą iš vaizdo (OCR)",
+    "fileRetrievalEnabled": "Įjungti RAG dokumentams"
+}

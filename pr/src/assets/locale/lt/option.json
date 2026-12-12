@@ -1,0 +1,32 @@
+{
+    "newChat": "Naujas pokalbis",
+    "selectAPrompt": "Pasirinkite užklausą",
+    "githubRepository": "GitHub saugykla",
+    "settings": "Nustatymai",
+    "sidebarTitle": "Pokalbių istorija",
+    "error": "Klaida",
+    "somethingWentWrong": "Įvyko klaida",
+    "validationSelectModel": "Norėdami tęsti, pasirinkite modelį",
+    "deleteHistoryConfirmation": "Ar tikrai norite ištrinti šią istoriją?",
+    "editHistoryTitle": "Įveskite naują pavadinimą",
+    "temporaryChat": "Laikinas pokalbis",
+    "more": {
+        "copy": {
+            "group": "Kopijuoti",
+            "asText": "Kopijuoti kaip tekstą",
+            "asMarkdown": "Kopijuoti kaip Markdown",
+            "success": "Nukopijuota į iškarpinę!"
+        },
+        "download": {
+            "group": "Atsisiųsti",
+            "text": "Teksto failas (.txt)",
+            "markdown": "Markdown (.md)",
+            "json": "JSON failas (.json)",
+            "image": "Vaizdas (.png)"
+        },
+        "share": "Bendrinti"
+    },
+    "chatSaved": "Pokalbis išsaugotas",
+    "temporaryChatSavedSuccessfully": "Laikinas pokalbis sėkmingai išsaugotas",
+    "failedToSaveTemporaryChat": "Nepavyko išsaugoti laikino pokalbio. Bandykite dar kartą."
+}
